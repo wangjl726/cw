@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "tag": "v0.2.0",
+  "version": "0.2.0",
+  "base_version": "0.2.0",
+  "prerelease": false,
+  "published_at": "2026-12-23T10:02:57Z",
+  "notes": "## 变更\n\n- fix(release): --channel 改为 --pages-only 时可不填\n- feat(release): Pages 同步改 Git Data API 单提交（避免逐文件提交触发多次 Pages 构建撞车）+ --pages-only",
+  "assets": {
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.0/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.0/cw-win.zip"
+  }
+}
