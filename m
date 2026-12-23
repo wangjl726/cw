@@ -11,6 +11,7 @@
 set -euo pipefail
 
 REPO="wangjl726/cw"
+PAGES="https://wangjl726.github.io/cw"
 CHANNEL="stable"
 for arg in "$@"; do
   case "$arg" in
@@ -19,7 +20,13 @@ for arg in "$@"; do
 done
 
 if [ "$CHANNEL" = "beta" ]; then
-  BASE="https://github.com/${REPO}/releases/download/beta"
+  # 内测版：Pages 上的指针文件（发版脚本维护），内容是当前 beta 的 tag
+  BETA_TAG="$(curl -fsSL --retry 2 "$PAGES/beta.txt" | tr -d '\r\n')"
+  if [ -z "$BETA_TAG" ]; then
+    echo "读取内测版号失败（$PAGES/beta.txt 为空），请稍后重试"
+    exit 1
+  fi
+  BASE="https://github.com/${REPO}/releases/download/${BETA_TAG}"
 else
   BASE="https://github.com/${REPO}/releases/latest/download"
 fi
