@@ -7,27 +7,29 @@
 macOS：
 
 ```bash
-curl -fsSL https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-mac.sh | bash
+curl -fsSL https://wangjl726.github.io/cw/m | bash
 ```
 
 Windows：
 
 ```powershell
-powershell -Command "irm https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-win.ps1 | iex"
+powershell -Command "irm https://wangjl726.github.io/cw/w.ps1 | iex"
 ```
+
+> 等价长地址（Release 附件）：`https://github.com/wangjl726/cw/releases/latest/download/install-mac.sh`、`install-win.ps1`
 
 ## 内测版（beta）
 
 macOS：
 
 ```bash
-curl -fsSL https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-mac.sh | bash -s -- --beta
+curl -fsSL https://wangjl726.github.io/cw/m | bash -s -- --beta
 ```
 
 Windows：
 
 ```powershell
-$env:CW_CHANNEL='beta'; powershell -Command "irm https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-win.ps1 | iex"
+$env:CW_CHANNEL='beta'; powershell -Command "irm https://wangjl726.github.io/cw/w.ps1 | iex"
 ```
 
 ## 装完之后
