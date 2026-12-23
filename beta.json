@@ -1,0 +1,13 @@
+{
+  "channel": "beta",
+  "tag": "v0.2.0-beta.1",
+  "version": "0.2.0-beta.1",
+  "base_version": "0.2.0",
+  "prerelease": true,
+  "published_at": "2026-12-23T09:55:38Z",
+  "notes": "## 变更\n\n- fix(build): Windows 控制台 cp1252 下打印中文/emoji 崩（reconfigure utf-8）\n- chore(release): 发版脚本校验远程 main 改走 GitHub API（绕开被拦的 github.com:443）\n- feat(release): 发版脚本支持内测/正式双渠道 + Pages 版本清单 + Windows 构建/自更新 + 退出停代理\n- docs: 安装命令改 GitHub Pages 短地址（/cw/m、/cw/w.ps1）；发布仓改名 cw",
+  "assets": {
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.0-beta.1/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.0-beta.1/cw-win.zip"
+  }
+}
