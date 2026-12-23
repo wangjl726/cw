@@ -9,8 +9,16 @@
 $ErrorActionPreference = 'Stop'
 
 $repo = 'wangjl726/cw'
+$pages = 'https://wangjl726.github.io/cw'
 $channel = if ($env:CW_CHANNEL) { $env:CW_CHANNEL } elseif ($env:TESTPILOT_CHANNEL) { $env:TESTPILOT_CHANNEL } else { 'stable' }
-$base = if ($channel -eq 'beta') { "https://github.com/$repo/releases/download/beta" } else { "https://github.com/$repo/releases/latest/download" }
+if ($channel -eq 'beta') {
+    # 内测版：Pages 上的指针文件（发版脚本维护），内容是当前 beta 的 tag
+    $betaTag = (Invoke-WebRequest -Uri "$pages/beta.txt" -UseBasicParsing).Content.Trim()
+    if (-not $betaTag) { throw "读取内测版号失败（$pages/beta.txt 为空），请稍后重试" }
+    $base = "https://github.com/$repo/releases/download/$betaTag"
+} else {
+    $base = "https://github.com/$repo/releases/latest/download"
+}
 
 $appName = '客户端工作台'
 $asset = 'cw-win.zip'
