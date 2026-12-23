@@ -23,7 +23,7 @@ else
 fi
 
 APP_NAME="TestPilot工作台"
-ASSET="${APP_NAME}-mac.zip"
+ASSET="testpilot-workbench-mac.zip"
 DEST_DIR="$HOME/Applications"
 APP_DIR="$DEST_DIR/${APP_NAME}.app"
 

@@ -11,7 +11,7 @@ $channel = if ($env:TESTPILOT_CHANNEL) { $env:TESTPILOT_CHANNEL } else { 'stable
 $base = if ($channel -eq 'beta') { "https://github.com/$repo/releases/download/beta" } else { "https://github.com/$repo/releases/latest/download" }
 
 $appName = 'TestPilot工作台'
-$asset = "$appName-win.zip"
+$asset = 'testpilot-workbench-win.zip'
 $dest = Join-Path $env:LOCALAPPDATA 'TestPilotWorkbench'
 
 $tmp = Join-Path $env:TEMP ("tpwb-" + [guid]::NewGuid().ToString('N'))
