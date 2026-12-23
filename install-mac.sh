@@ -1,14 +1,16 @@
 #!/usr/bin/env bash
 # 客户端工作台（Client Workbench）· macOS 安装 / 升级脚本（一条命令）
 #
-# 公开版：
-#   curl -fsSL https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-mac.sh | bash
-# 内测版（beta）：
-#   curl -fsSL https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-mac.sh | bash -s -- --beta
+# 公开版（GitHub Pages 短地址）：
+#   curl -fsSL https://wangjl726.github.io/cw/m | bash
+# 内测版（beta）：末尾加 `-s -- --beta`
+#   curl -fsSL https://wangjl726.github.io/cw/m | bash -s -- --beta
+# 等价长地址（Release 附件）：
+#   curl -fsSL https://github.com/wangjl726/cw/releases/latest/download/install-mac.sh | bash
 #
 set -euo pipefail
 
-REPO="wangjl726/client-workbench-releases"
+REPO="wangjl726/cw"
 CHANNEL="stable"
 for arg in "$@"; do
   case "$arg" in
