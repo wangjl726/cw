@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# TestPilot 端侧数据工作台 · macOS 安装 / 升级脚本（一条命令）
+# 客户端工作台（Client Workbench）· macOS 安装 / 升级脚本（一条命令）
 #
 # 公开版：
-#   curl -fsSL https://github.com/wangjl726/testpilot-workbench-releases/releases/latest/download/install-mac.sh | bash
+#   curl -fsSL https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-mac.sh | bash
 # 内测版（beta）：
-#   curl -fsSL https://github.com/wangjl726/testpilot-workbench-releases/releases/latest/download/install-mac.sh | bash -s -- --beta
+#   curl -fsSL https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-mac.sh | bash -s -- --beta
 #
 set -euo pipefail
 
-REPO="wangjl726/testpilot-workbench-releases"
+REPO="wangjl726/client-workbench-releases"
 CHANNEL="stable"
 for arg in "$@"; do
   case "$arg" in
@@ -22,8 +22,8 @@ else
   BASE="https://github.com/${REPO}/releases/latest/download"
 fi
 
-APP_NAME="TestPilot工作台"
-ASSET="testpilot-workbench-mac.zip"
+APP_NAME="客户端工作台"
+ASSET="cw-mac.zip"
 DEST_DIR="$HOME/Applications"
 APP_DIR="$DEST_DIR/${APP_NAME}.app"
 
@@ -39,7 +39,7 @@ rm -rf "$APP_DIR"
 mv "$TMP/unpack/${APP_NAME}.app" "$APP_DIR"
 xattr -dr com.apple.quarantine "$APP_DIR" 2>/dev/null || true
 
-# 建 CLI 命令 testpilot-workbench（优先 /opt/homebrew/bin，其次 ~/.local/bin）
+# 建 CLI 命令 cw（别名 cwb）（优先 /opt/homebrew/bin，其次 ~/.local/bin）
 CLI_DIR=""
 for d in /opt/homebrew/bin /usr/local/bin; do
   if [ -d "$d" ] && [ -w "$d" ]; then CLI_DIR="$d"; break; fi
@@ -52,10 +52,11 @@ if [ -z "$CLI_DIR" ]; then
   fi
   case ":$PATH:" in
     *":$CLI_DIR:"*) ;;
-    *) echo "提示：重新打开终端后 testpilot-workbench 命令生效（已把 $CLI_DIR 写入 ~/.zshrc）" ;;
+    *) echo "提示：重新打开终端后 cw 命令生效（已把 $CLI_DIR 写入 ~/.zshrc）" ;;
   esac
 fi
-ln -sf "$APP_DIR/Contents/MacOS/${APP_NAME}" "$CLI_DIR/testpilot-workbench"
+ln -sf "$APP_DIR/Contents/MacOS/${APP_NAME}" "$CLI_DIR/cw"
+ln -sf "$APP_DIR/Contents/MacOS/${APP_NAME}" "$CLI_DIR/cwb"
 
 echo "✅ 已安装 ${APP_NAME} → $APP_DIR"
-echo "   用法：testpilot-workbench ｜ doctor ｜ version ｜ update"
+echo "   用法：cw ｜ doctor ｜ version ｜ update"

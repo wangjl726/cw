@@ -1,20 +1,20 @@
-# TestPilot 端侧数据工作台 · Windows 安装 / 升级脚本（一条命令）
+# 客户端工作台（Client Workbench）· Windows 安装 / 升级脚本（一条命令）
 #
 # 公开版：
-#   powershell -Command "irm https://github.com/wangjl726/testpilot-workbench-releases/releases/latest/download/install-win.ps1 | iex"
-# 内测版（beta）：先设 $env:TESTPILOT_CHANNEL='beta' 再跑同一命令
+#   powershell -Command "irm https://github.com/wangjl726/client-workbench-releases/releases/latest/download/install-win.ps1 | iex"
+# 内测版（beta）：先设 $env:CW_CHANNEL='beta' 再跑同一命令
 
 $ErrorActionPreference = 'Stop'
 
-$repo = 'wangjl726/testpilot-workbench-releases'
-$channel = if ($env:TESTPILOT_CHANNEL) { $env:TESTPILOT_CHANNEL } else { 'stable' }
+$repo = 'wangjl726/client-workbench-releases'
+$channel = if ($env:CW_CHANNEL) { $env:CW_CHANNEL } elseif ($env:TESTPILOT_CHANNEL) { $env:TESTPILOT_CHANNEL } else { 'stable' }
 $base = if ($channel -eq 'beta') { "https://github.com/$repo/releases/download/beta" } else { "https://github.com/$repo/releases/latest/download" }
 
-$appName = 'TestPilot工作台'
-$asset = 'testpilot-workbench-win.zip'
-$dest = Join-Path $env:LOCALAPPDATA 'TestPilotWorkbench'
+$appName = '客户端工作台'
+$asset = 'cw-win.zip'
+$dest = Join-Path $env:LOCALAPPDATA 'ClientWorkbench'
 
-$tmp = Join-Path $env:TEMP ("tpwb-" + [guid]::NewGuid().ToString('N'))
+$tmp = Join-Path $env:TEMP ("wb-" + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $tmp | Out-Null
 Write-Host "→ 下载 $asset（$channel）…"
 Invoke-WebRequest -Uri "$base/$asset" -OutFile (Join-Path $tmp $asset) -UseBasicParsing
@@ -27,10 +27,12 @@ if (Test-Path $dest) { Remove-Item -Recurse -Force $dest }
 Copy-Item -Recurse -Force $src $dest
 Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
 
-# 建 CLI 命令 testpilot-workbench（.cmd 入口），并把目录加入用户 PATH
+# 建 CLI 命令 cw（别名 cwb）（.cmd 入口），并把目录加入用户 PATH
 $exe = Join-Path $dest "$appName.exe"
-$cmd = Join-Path $dest 'testpilot-workbench.cmd'
+$cmd = Join-Path $dest 'cw.cmd'
+$cmdAlias = Join-Path $dest 'cwb.cmd'
 "@echo off`r`n`"$exe`" %*" | Set-Content -Path $cmd -Encoding ASCII
+Copy-Item -Force $cmd $cmdAlias
 
 $userPath = [Environment]::GetEnvironmentVariable('Path', 'User')
 if (-not $userPath) { $userPath = '' }
@@ -40,4 +42,4 @@ if ($userPath -notlike "*$dest*") {
 }
 
 Write-Host "✅ 已安装 $appName → $dest"
-Write-Host "   新开一个终端窗口后可用：testpilot-workbench ｜ doctor ｜ version ｜ update"
+Write-Host "   新开一个终端窗口后可用：cw ｜ doctor ｜ version ｜ update"
