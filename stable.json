@@ -1,13 +1,17 @@
 {
   "channel": "stable",
-  "tag": "v0.2.2",
-  "version": "0.2.2",
-  "base_version": "0.2.2",
+  "tag": "v0.2.3",
+  "version": "0.2.3",
+  "base_version": "0.2.3",
   "prerelease": false,
-  "published_at": "2026-12-23T10:35:25Z",
-  "notes": "发布时间 2026-12-23T10:35:25.540400+00:00",
+  "published_at": "2026-12-23T11:03:05Z",
+  "notes": "发布时间 2026-12-23T11:03:05.203697+00:00",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.2/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.2/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.3/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.3/cw-win.zip"
+  },
+  "asset_api_urls": {
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/927514458",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/927514445"
   }
 }
