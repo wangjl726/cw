@@ -1,10 +1,11 @@
-# 客户端工作台（Client Workbench）· Windows 安装 / 升级脚本（一条命令）
+# 客户端工作台（Client Workbench）· Windows 安装 / 升级脚本（一条命令，PowerShell）
 #
-# 公开版（GitHub Pages 短地址）：
-#   powershell -Command "irm https://wangjl726.github.io/cw/w.ps1 | iex"
+# 正式版（GitHub Pages 短地址）：
+#   irm https://wangjl726.github.io/cw/w.ps1 | iex
 # 内测版（beta）：先设 $env:CW_CHANNEL='beta' 再跑同一命令
-# 等价长地址（Release 附件）：
-#   powershell -Command "irm https://github.com/wangjl726/cw/releases/latest/download/install-win.ps1 | iex"
+#   $env:CW_CHANNEL='beta'; irm https://wangjl726.github.io/cw/w.ps1 | iex
+# 若在 cmd 里执行，用 powershell -Command "..." 包一层；
+# 等价长地址（Release 附件）：https://github.com/wangjl726/cw/releases/latest/download/install-win.ps1
 
 $ErrorActionPreference = 'Stop'
 

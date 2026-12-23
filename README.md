@@ -2,35 +2,17 @@
 
 本仓库只放 **安装脚本**、**构建产物** 与 **版本清单**（不含源码）。
 
-## 安装（公开版 stable）
+## 安装 / 升级（一条命令，系统自带终端里粘贴回车）
 
-macOS：
+两条命令结构一致：`<下载> | <执行>`。
 
-```bash
-curl -fsSL https://wangjl726.github.io/cw/m | bash
-```
+| 系统 | 终端 | 正式版（stable） | 内测版（beta） |
+|---|---|---|---|
+| macOS | 终端（zsh / bash） | `curl -fsSL https://wangjl726.github.io/cw/m \| bash` | `curl -fsSL https://wangjl726.github.io/cw/m \| bash -s -- --beta` |
+| Windows | PowerShell | `irm https://wangjl726.github.io/cw/w.ps1 \| iex` | `$env:CW_CHANNEL='beta'; irm https://wangjl726.github.io/cw/w.ps1 \| iex` |
 
-Windows：
-
-```powershell
-powershell -Command "irm https://wangjl726.github.io/cw/w.ps1 | iex"
-```
-
+> Windows 若在 cmd 里跑：`powershell -Command "irm https://wangjl726.github.io/cw/w.ps1 | iex"`。
 > 等价长地址（Release 附件）：`https://github.com/wangjl726/cw/releases/latest/download/install-mac.sh`、`install-win.ps1`
-
-## 内测版（beta）
-
-macOS：
-
-```bash
-curl -fsSL https://wangjl726.github.io/cw/m | bash -s -- --beta
-```
-
-Windows：
-
-```powershell
-$env:CW_CHANNEL='beta'; powershell -Command "irm https://wangjl726.github.io/cw/w.ps1 | iex"
-```
 
 安装脚本读的扁平清单在 [`stable.txt`](https://wangjl726.github.io/cw/stable.txt) /
 [`beta.txt`](https://wangjl726.github.io/cw/beta.txt)（`tag=` + 每个包的直连 URL 与 GitHub API 兜底 URL，
