@@ -8,27 +8,60 @@
 
 $ErrorActionPreference = 'Stop'
 
-$repo = 'wangjl726/cw'
 $pages = 'https://wangjl726.github.io/cw'
 $channel = if ($env:CW_CHANNEL) { $env:CW_CHANNEL } elseif ($env:TESTPILOT_CHANNEL) { $env:TESTPILOT_CHANNEL } else { 'stable' }
-if ($channel -eq 'beta') {
-    # 内测版：Pages 上的指针文件（发版脚本维护），内容是当前 beta 的 tag
-    $betaTag = (Invoke-WebRequest -Uri "$pages/beta.txt" -UseBasicParsing).Content.Trim()
-    if (-not $betaTag) { throw "读取内测版号失败（$pages/beta.txt 为空），请稍后重试" }
-    $base = "https://github.com/$repo/releases/download/$betaTag"
-} else {
-    $base = "https://github.com/$repo/releases/latest/download"
-}
 
 $appName = '客户端工作台'
 $asset = 'cw-win.zip'
 $dest = Join-Path $env:LOCALAPPDATA 'ClientWorkbench'
 
+# 渠道清单（发版脚本维护）：tag=... / cw-win.zip=<直连> / cw-win.zip.api=<GitHub API 资产地址>
+try {
+    $specText = (Invoke-WebRequest -Uri "$pages/$channel.txt" -UseBasicParsing).Content
+} catch {
+    throw "读取版本清单失败（$pages/$channel.txt）：$($_.Exception.Message)"
+}
+$spec = @{}
+foreach ($line in ($specText -split "`r?`n")) {
+    $i = $line.IndexOf('=')
+    if ($i -gt 0) { $spec[$line.Substring(0, $i)] = $line.Substring($i + 1) }
+}
+$tag = $spec['tag']
+$primary = $spec[$asset]
+$apiUrl = $spec["$asset.api"]
+
 $tmp = Join-Path $env:TEMP ("wb-" + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $tmp | Out-Null
-Write-Host "→ 下载 $asset（$channel）…"
-Invoke-WebRequest -Uri "$base/$asset" -OutFile (Join-Path $tmp $asset) -UseBasicParsing
-Expand-Archive -Path (Join-Path $tmp $asset) -DestinationPath (Join-Path $tmp 'unpack') -Force
+$zipPath = Join-Path $tmp $asset
+
+function Get-FileWithRetry([string]$url, [string]$accept) {
+    for ($i = 1; $i -le 3; $i++) {
+        try {
+            if ($accept) {
+                Invoke-WebRequest -Uri $url -OutFile $zipPath -UseBasicParsing -Headers @{ Accept = $accept }
+            } else {
+                Invoke-WebRequest -Uri $url -OutFile $zipPath -UseBasicParsing
+            }
+            return $true
+        } catch {
+            Write-Host "   下载中断，重试（$i/3）…"
+            Start-Sleep -Seconds 2
+        }
+    }
+    return $false
+}
+
+Write-Host "→ 下载 $asset（$channel：$tag）…"
+$ok = $false
+if ($primary) { $ok = Get-FileWithRetry $primary '' }
+if (-not $ok -and $apiUrl) {
+    # 被网络拦住时走 GitHub API 资产通道（api.github.com，公司网络通常可达）
+    Write-Host "→ 直连下载失败，改走 GitHub API 通道…"
+    $ok = Get-FileWithRetry $apiUrl 'application/octet-stream'
+}
+if (-not $ok) { throw "下载失败：检查网络或稍后重试" }
+
+Expand-Archive -Path $zipPath -DestinationPath (Join-Path $tmp 'unpack') -Force
 
 $src = Join-Path (Join-Path $tmp 'unpack') $appName
 if (-not (Test-Path $src)) { throw "压缩包里没有 $appName 目录" }
@@ -37,18 +70,13 @@ if (Test-Path $dest) { Remove-Item -Recurse -Force $dest }
 Copy-Item -Recurse -Force $src $dest
 Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
 
-# 建 CLI 命令 cw（别名 cwb）（.cmd 入口），并把目录加入用户 PATH
+# 建 CLI 命令 cw（别名 cwb）：复用 App 内同一实现（和双击打开 App 首次自动注册一致）
 $exe = Join-Path $dest "$appName.exe"
-$cmd = Join-Path $dest 'cw.cmd'
-$cmdAlias = Join-Path $dest 'cwb.cmd'
-"@echo off`r`n`"$exe`" %*" | Set-Content -Path $cmd -Encoding ASCII
-Copy-Item -Force $cmd $cmdAlias
-
-$userPath = [Environment]::GetEnvironmentVariable('Path', 'User')
-if (-not $userPath) { $userPath = '' }
-if ($userPath -notlike "*$dest*") {
-    $newPath = ($userPath.TrimEnd(';') + ';' + $dest).TrimStart(';')
-    [Environment]::SetEnvironmentVariable('Path', $newPath, 'User')
+try {
+    $p = Start-Process -FilePath $exe -ArgumentList 'install-cli' -Wait -PassThru
+    if ($p.ExitCode -ne 0) { Write-Host "⚠️ 创建 cw 命令失败，可重开终端后重试" }
+} catch {
+    Write-Host "⚠️ 创建 cw 命令失败：$($_.Exception.Message)"
 }
 
 Write-Host "✅ 已安装 $appName → $dest"

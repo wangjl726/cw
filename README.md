@@ -32,9 +32,14 @@ Windows：
 $env:CW_CHANNEL='beta'; powershell -Command "irm https://wangjl726.github.io/cw/w.ps1 | iex"
 ```
 
-内测版号写在 [`beta.txt`](https://wangjl726.github.io/cw/beta.txt)，版本清单在
-[`beta.json`](https://wangjl726.github.io/cw/beta.json)；公开版清单位于
-[`stable.json`](https://wangjl726.github.io/cw/stable.json)。
+安装脚本读的扁平清单在 [`stable.txt`](https://wangjl726.github.io/cw/stable.txt) /
+[`beta.txt`](https://wangjl726.github.io/cw/beta.txt)（`tag=` + 每个包的直连 URL 与 GitHub API 兜底 URL，
+直连被公司网络拦住时自动走 API 通道）；版本清单在
+[`stable.json`](https://wangjl726.github.io/cw/stable.json) /
+[`beta.json`](https://wangjl726.github.io/cw/beta.json)（`cw version` / `cw update` 读它）。
+
+手动下载 `cw-mac.zip` / `cw-win.zip` 解压后**双击打开一次 App**，也会自动创建 `cw` / `cwb` 命令
+（与安装脚本同一实现；`cw install-cli` 可手动修复）。
 
 ## 装完之后
 

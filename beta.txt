@@ -1,1 +1,5 @@
-v0.2.2-beta.1
+tag=v0.2.3-beta.1
+cw-mac.zip=https://github.com/wangjl726/cw/releases/download/v0.2.3-beta.1/cw-mac.zip
+cw-mac.zip.api=https://api.github.com/repos/wangjl726/cw/releases/assets/927496839
+cw-win.zip=https://github.com/wangjl726/cw/releases/download/v0.2.3-beta.1/cw-win.zip
+cw-win.zip.api=https://api.github.com/repos/wangjl726/cw/releases/assets/927496836

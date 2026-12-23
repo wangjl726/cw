@@ -1,13 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.2.2-beta.1",
-  "version": "0.2.2-beta.1",
-  "base_version": "0.2.2",
+  "tag": "v0.2.3-beta.1",
+  "version": "0.2.3-beta.1",
+  "base_version": "0.2.3",
   "prerelease": true,
-  "published_at": "2026-12-23T10:32:02Z",
-  "notes": "## 变更\n\n- fix(proxy): 退出清理装好信号 handler（uvicorn 重发信号不走 atexit）+ PID 文件丢失时按命令行回收占端口的旧 mitmdump；v0.2.2",
+  "published_at": "2026-12-23T10:58:12Z",
+  "notes": "## 变更\n\n- feat(install): App 首次启动自动建 cw 命令（zip 解压同样可用）+ 安装下载改 HTTP/1.1 重试与 GitHub API 兜底通道；v0.2.3\n- docs(agent): 发布链路补齐执行账",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.2-beta.1/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.2-beta.1/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.3-beta.1/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.3-beta.1/cw-win.zip"
+  },
+  "asset_api_urls": {
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/927496839",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/927496836"
   }
 }
