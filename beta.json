@@ -1,13 +1,13 @@
 {
   "channel": "beta",
-  "tag": "v0.2.1-beta.1",
-  "version": "0.2.1-beta.1",
-  "base_version": "0.2.1",
+  "tag": "v0.2.2-beta.1",
+  "version": "0.2.2-beta.1",
+  "base_version": "0.2.2",
   "prerelease": true,
-  "published_at": "2026-12-23T10:14:22Z",
-  "notes": "## 变更\n\n- fix(build): 打包版 HTTPS 用 certifi CA（frozen 无系统 CA 路径）+ 版本查询并发；v0.2.1",
+  "published_at": "2026-12-23T10:32:02Z",
+  "notes": "## 变更\n\n- fix(proxy): 退出清理装好信号 handler（uvicorn 重发信号不走 atexit）+ PID 文件丢失时按命令行回收占端口的旧 mitmdump；v0.2.2",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.1-beta.1/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.1-beta.1/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.2-beta.1/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.2-beta.1/cw-win.zip"
   }
 }
