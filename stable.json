@@ -1,17 +1,17 @@
 {
   "channel": "stable",
-  "tag": "v0.2.7",
-  "version": "0.2.7",
-  "base_version": "0.2.7",
+  "tag": "v0.2.8",
+  "version": "0.2.8",
+  "base_version": "0.2.8",
   "prerelease": false,
-  "published_at": "2026-12-24T15:51:11Z",
-  "notes": "## 变更\n\n- fix(auth): 飞书登录改走 loopback IP 回调 + 弹窗收尾页（删掉「粘贴回调地址」）",
+  "published_at": "2026-12-24T16:53:07Z",
+  "notes": "## 变更\n\n- style(ui): 设计令牌 + 卡片化布局重做；build 时间按本地时区显示；0.2.8",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.7/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.7/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.8/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.8/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935386258",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935386250"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935673779",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935673795"
   }
 }
