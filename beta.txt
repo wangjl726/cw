@@ -1,5 +1,5 @@
-tag=v0.2.4-beta.3
-cw-mac.zip=https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.3/cw-mac.zip
-cw-mac.zip.api=https://api.github.com/repos/wangjl726/cw/releases/assets/932139059
-cw-win.zip=https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.3/cw-win.zip
-cw-win.zip.api=https://api.github.com/repos/wangjl726/cw/releases/assets/932139084
+tag=v0.2.4-beta.4
+cw-mac.zip=https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.4/cw-mac.zip
+cw-mac.zip.api=https://api.github.com/repos/wangjl726/cw/releases/assets/932226946
+cw-win.zip=https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.4/cw-win.zip
+cw-win.zip.api=https://api.github.com/repos/wangjl726/cw/releases/assets/932226942
