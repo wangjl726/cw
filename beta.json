@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.2.7-beta.1",
-  "version": "0.2.7-beta.1",
-  "base_version": "0.2.7",
+  "tag": "v0.2.8-beta.1",
+  "version": "0.2.8-beta.1",
+  "base_version": "0.2.8",
   "prerelease": true,
-  "published_at": "2026-12-24T15:57:39Z",
-  "notes": "发布时间 2026-12-24T15:57:39.756626+00:00",
+  "published_at": "2026-12-24T16:57:32Z",
+  "notes": "发布时间 2026-12-24T16:57:32.758702+00:00",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.7-beta.1/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.7-beta.1/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.8-beta.1/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.8-beta.1/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935404311",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935404322"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935694318",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935694328"
   }
 }
