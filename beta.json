@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.2.4-beta.11",
-  "version": "0.2.4-beta.11",
-  "base_version": "0.2.4",
+  "tag": "v0.2.5-beta.1",
+  "version": "0.2.5-beta.1",
+  "base_version": "0.2.5",
   "prerelease": true,
-  "published_at": "2026-12-24T14:44:13Z",
-  "notes": "## 变更\n\n- feat(cli): 统一命令交互 —— 下载进度+有界重试+通道回退+失败提示+Ctrl+C+--beta 委派\n- style(ui): 顶栏样式重做 —— ghost 次级入口 + 下划线页签 + Beta 小标",
+  "published_at": "2026-12-24T14:55:16Z",
+  "notes": "发布时间 2026-12-24T14:55:16.563735+00:00",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.11/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.11/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.5-beta.1/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.5-beta.1/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935054367",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935054372"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935108463",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935108460"
   }
 }
