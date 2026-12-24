@@ -1,17 +1,17 @@
 {
   "channel": "stable",
-  "tag": "v0.2.8",
-  "version": "0.2.8",
-  "base_version": "0.2.8",
+  "tag": "v0.2.9",
+  "version": "0.2.9",
+  "base_version": "0.2.9",
   "prerelease": false,
-  "published_at": "2026-12-24T16:53:07Z",
-  "notes": "## 变更\n\n- style(ui): 设计令牌 + 卡片化布局重做；build 时间按本地时区显示；0.2.8",
+  "published_at": "2026-12-24T17:30:38Z",
+  "notes": "## 变更\n\n- style(ui): 字体字号与可操作组件标准化（跨页面统一）；0.2.9",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.8/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.8/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.9/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.9/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935673779",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935673795"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935847047",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935847034"
   }
 }
