@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.2.4-beta.4",
-  "version": "0.2.4-beta.4",
+  "tag": "v0.2.4-beta.5",
+  "version": "0.2.4-beta.5",
   "base_version": "0.2.4",
   "prerelease": true,
-  "published_at": "2026-12-24T04:00:42Z",
-  "notes": "同 v0.2.4 正式版内容：本地双版本（cw / cw --beta）；Ctrl+C 退出提示；问题反馈（飞书机器人私信）；飞书网页授权登录；数据根 ~/ClientWorkbench。",
+  "published_at": "2026-12-24T09:13:48Z",
+  "notes": "## 变更\n\n- docs(D5): 三级实现手册 + README/功能清单同步到 cw_core/cw_dmall/cw_app\n- refactor(D3+D4): 通用数据分析页进 cw_core/static + 打包清单改由 build_manifest 生成\n- chore(D1 补): 删除搬迁后遗留的 track_verify/ 与 web_platform/ 文件\n- refactor(D2b): 路由 Blueprint 拆分 —— 通用路由进 cw_core.webapi，业务路由进 cw_dmall.web.routes\n- refactor(D2a): 端口反转 —— 抓包钩子/配置模板/身份/反馈/体检/状态走 PackRegistry\n- refactor(D1): 机械搬迁 —— track_verify 拆入 cw_core/cw_dmall，web_platform 改 cw_app\n- refactor(D0): 方案 D 骨架 —— cw_core 端口协议 + pack 注册表 + 依赖门禁\n- chore(cleanup): 清掉 5 处历史残留（单样本回写路由 / 过期 title / dead JS / shared.css 瘦身 / 8900 调试入口）\n- feat(startup): 固定入口 clientworkbench.localhost:8000 + 已运行复用标签 + 统一 cw 命令（移除 start.sh）\n- refactor(S3): webapp 1012→925 行（回写执行/初始化/汇总/域名规则下沉领域模块）\n- refactor(S6): 3339 行单测试文件拆成 9 个模块 + support/conftest 共享\n- refactor(S7): 依赖方向收口 —— update_check/release_channel 挪进 track_verify\n- feat(ui): 内测版（beta）左上角品牌显示「客户端工作台-Beta版」\n- refactor(S5): dashboard.html 拆成骨架 + static/dashboard.{css,js}，环境走 window.__CW_ENV__ 注入\n- refactor(S4): verify_run 规则收敛为不可变快照（reload 只换引用）\n- refactor(S3): 拆出领域模块，webapp.py 2030→1008 行只留路由\n- refactor(S2): 路径常量改函数（track_root/sessions_dir/run_dir/expectations_dir），测试改走 CW_DATA_ROOT\n- refactor(S1): 配置原子写+凭证文件 0600+mitmdump.log 20MB 轮转\n- fix(proxy): 8899 被占用时给中文可执行提示 + cw doctor 检测代理端口占用\n- docs(agent): 退出 UX + 双版本 + stable v0.2.4 / beta v0.2.4-beta.4 执行账",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.4/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.4/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.5/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.5/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/932226946",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/932226942"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/933510107",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/933510072"
   }
 }
