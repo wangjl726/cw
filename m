@@ -21,7 +21,11 @@ done
 APP_NAME="客户端工作台"
 ASSET="cw-mac.zip"
 DEST_DIR="$HOME/Applications"
-APP_DIR="$DEST_DIR/${APP_NAME}.app"
+if [ "$CHANNEL" = "beta" ]; then
+  APP_DIR="$DEST_DIR/${APP_NAME}内测版.app"   # 内测版单独一个 App，和正式版可同时装
+else
+  APP_DIR="$DEST_DIR/${APP_NAME}.app"
+fi
 
 # 渠道清单（发版脚本维护）：tag=... / cw-mac.zip=<直连> / cw-mac.zip.api=<GitHub API 资产地址>
 SPEC="$(curl -fsSL --http1.1 --connect-timeout 20 --max-time 60 "${PAGES}/${CHANNEL}.txt")" || {

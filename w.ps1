@@ -14,8 +14,9 @@ $channel = if ($env:CW_CHANNEL) { $env:CW_CHANNEL } else { 'stable' }
 
 $appName = '客户端工作台'
 $asset = 'cw-win.zip'
-# 安装目录：per-user 程序目录（与数据目录 %USERPROFILE%\ClientWorkbench 分开，整目录重建不影响数据）
+# 安装目录：per-user 程序目录（正式版 ClientWorkbench / 内测版 ClientWorkbenchBeta 互不覆盖；与数据目录分开）
 $dest = Join-Path $env:LOCALAPPDATA 'Programs\ClientWorkbench'
+if ($channel -eq 'beta') { $dest = Join-Path $env:LOCALAPPDATA 'Programs\ClientWorkbenchBeta' }
 $legacyDest = Join-Path $env:LOCALAPPDATA 'ClientWorkbench'
 
 # 渠道清单（发版脚本维护）：tag=... / cw-win.zip=<直连> / cw-win.zip.api=<GitHub API 资产地址>
@@ -74,7 +75,7 @@ Copy-Item -Recurse -Force $src $dest
 Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
 
 # 旧版安装目录（%LOCALAPPDATA%\ClientWorkbench）：升级后清掉旧副本（数据不在这里）
-if ((Test-Path $legacyDest) -and ($legacyDest -ne $dest)) {
+if ((Test-Path $legacyDest) -and ($legacyDest -ne $dest) -and ($channel -ne 'beta')) {
     try { Remove-Item -Recurse -Force $legacyDest -ErrorAction Stop } catch { Write-Host "⚠️ 旧安装目录未能删除（重开终端后可手动删）：$legacyDest" }
 }
 

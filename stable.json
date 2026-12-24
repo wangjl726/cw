@@ -1,17 +1,17 @@
 {
   "channel": "stable",
-  "tag": "v0.2.3",
-  "version": "0.2.3",
-  "base_version": "0.2.3",
+  "tag": "v0.2.4",
+  "version": "0.2.4",
+  "base_version": "0.2.4",
   "prerelease": false,
-  "published_at": "2026-12-23T11:05:49Z",
-  "notes": "发布时间 2026-12-23T11:03:05.203697+00:00",
+  "published_at": "2026-12-24T03:57:28Z",
+  "notes": "本地双版本：cw 启动正式版、cw --beta 启动内测版（两 App 独立安装、互不覆盖；cw update / cw update --beta 各更各的）；Ctrl+C 退出加中文提示（最多等 3 秒，再按可强制）；问题反馈（飞书「C端测试专家」机器人私信）；飞书网页授权登录；数据根 ~/ClientWorkbench（旧 ~/.cw 自动迁移）；包内默认配置快照；同渠道更新提示。\n\n## 变更\n\n- feat(cli): Ctrl+C 退出中文提示+限时收尾；本地双版本 cw=正式版 / cw --beta=内测版\n- docs(agent): 内测版 v0.2.4-beta.3 + 重定向 URL 验证执行账",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.3/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.3/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/927514458",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/927514445"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/932209374",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/932209371"
   }
 }
