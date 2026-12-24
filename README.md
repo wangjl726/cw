@@ -28,12 +28,13 @@
 ```text
 cw                启动（自动打开浏览器）
 cw doctor         环境自检
+cw data [--open]  查看 / 打开数据目录
 cw version        版本对比：当前 / 公开版 / 内测版
 cw update         升级到最新公开版
 cw update --beta  升级到最新内测版
 ```
 
-（命令别名 `cwb`。）升级也可以直接重跑上面的安装命令；运行数据在 `~/.cw/data`（Windows：`%USERPROFILE%\.cw\data`），升级不丢。
+（命令别名 `cwb`。）升级也可以直接重跑上面的安装命令；运行数据在 `~/ClientWorkbench/data`（Windows：`%USERPROFILE%\ClientWorkbench\data`），升级不丢（安装目录与数据目录分开；`cw data` 可查看 / 打开）。
 
 ## 发布记录
 

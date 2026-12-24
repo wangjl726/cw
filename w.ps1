@@ -10,11 +10,13 @@
 $ErrorActionPreference = 'Stop'
 
 $pages = 'https://wangjl726.github.io/cw'
-$channel = if ($env:CW_CHANNEL) { $env:CW_CHANNEL } elseif ($env:TESTPILOT_CHANNEL) { $env:TESTPILOT_CHANNEL } else { 'stable' }
+$channel = if ($env:CW_CHANNEL) { $env:CW_CHANNEL } else { 'stable' }
 
 $appName = '客户端工作台'
 $asset = 'cw-win.zip'
-$dest = Join-Path $env:LOCALAPPDATA 'ClientWorkbench'
+# 安装目录：per-user 程序目录（与数据目录 %USERPROFILE%\ClientWorkbench 分开，整目录重建不影响数据）
+$dest = Join-Path $env:LOCALAPPDATA 'Programs\ClientWorkbench'
+$legacyDest = Join-Path $env:LOCALAPPDATA 'ClientWorkbench'
 
 # 渠道清单（发版脚本维护）：tag=... / cw-win.zip=<直连> / cw-win.zip.api=<GitHub API 资产地址>
 try {
@@ -71,6 +73,11 @@ if (Test-Path $dest) { Remove-Item -Recurse -Force $dest }
 Copy-Item -Recurse -Force $src $dest
 Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
 
+# 旧版安装目录（%LOCALAPPDATA%\ClientWorkbench）：升级后清掉旧副本（数据不在这里）
+if ((Test-Path $legacyDest) -and ($legacyDest -ne $dest)) {
+    try { Remove-Item -Recurse -Force $legacyDest -ErrorAction Stop } catch { Write-Host "⚠️ 旧安装目录未能删除（重开终端后可手动删）：$legacyDest" }
+}
+
 # 建 CLI 命令 cw（别名 cwb）：复用 App 内同一实现（和双击打开 App 首次自动注册一致）
 $exe = Join-Path $dest "$appName.exe"
 try {
@@ -82,3 +89,4 @@ try {
 
 Write-Host "✅ 已安装 $appName → $dest"
 Write-Host "   新开一个终端窗口后可用：cw ｜ doctor ｜ version ｜ update"
+Write-Host "   数据目录：$env:USERPROFILE\ClientWorkbench（cw data 可查看 / 打开）"

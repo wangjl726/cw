@@ -84,3 +84,4 @@ fi
 
 echo "✅ 已安装 ${APP_NAME} → $APP_DIR"
 echo "   用法：cw ｜ doctor ｜ version ｜ update"
+echo "   数据目录：$HOME/ClientWorkbench（cw data 可查看 / 打开）"
