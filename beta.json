@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.2.4-beta.9",
-  "version": "0.2.4-beta.9",
+  "tag": "v0.2.4-beta.10",
+  "version": "0.2.4-beta.10",
   "base_version": "0.2.4",
   "prerelease": true,
-  "published_at": "2026-12-24T14:08:45Z",
-  "notes": "## 变更\n\n- fix(auth): 飞书 OAuth 回调归一为 localhost（Chrome 本地网络拦截挡住 *.localhost 回跳）",
+  "published_at": "2026-12-24T14:41:19Z",
+  "notes": "## 变更\n\n- feat(cli): 统一命令交互 —— 下载进度+有界重试+通道回退+失败提示+Ctrl+C+--beta 委派\n- style(ui): 顶栏样式重做 —— ghost 次级入口 + 下划线页签 + Beta 小标",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.9/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.9/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.10/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.10/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/934886859",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/934886857"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935042005",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935042002"
   }
 }
