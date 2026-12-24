@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.2.4-beta.2",
-  "version": "0.2.4-beta.2",
+  "tag": "v0.2.4-beta.3",
+  "version": "0.2.4-beta.3",
   "base_version": "0.2.4",
   "prerelease": true,
-  "published_at": "2026-12-24T02:52:33Z",
-  "notes": "更新提示改为同渠道比较：正式版只比 stable、内测版只比 beta（内测版提示命令 cw update --beta）。\n\n## 变更\n\n- feat(update-check): 更新提示按渠道各比各的（正式版只比 stable，内测版只比 beta）\n- docs(agent): 发内测版 v0.2.4-beta.1 执行账",
+  "published_at": "2026-12-24T03:36:33Z",
+  "notes": "新增：问题反馈/日志上报（头部「问题反馈」→ 飞书「C端测试专家」机器人私信发给应用所有者）；飞书网页授权登录（头部「飞书登录」，需先在开发者后台加重定向 URL http://localhost:8000/track/auth/callback）；日志尾部读修复。\n\n## 变更\n\n- feat(workbench): 问题反馈/日志上报（飞书机器人私信）+ 飞书网页授权登录 + 日志尾部读\n- docs(agent): 同渠道更新提示 + 内测版 v0.2.4-beta.2 执行账",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.2/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.2/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.3/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.3/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/931987336",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/931987335"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/932139059",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/932139084"
   }
 }
