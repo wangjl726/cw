@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.2.4-beta.1",
-  "version": "0.2.4-beta.1",
+  "tag": "v0.2.4-beta.2",
+  "version": "0.2.4-beta.2",
   "base_version": "0.2.4",
   "prerelease": true,
-  "published_at": "2026-12-24T02:43:12Z",
-  "notes": "数据根迁到 ~/ClientWorkbench（旧 ~/.cw 自动迁移；Windows 安装目录改 %LOCALAPPDATA%\\Programs\\ClientWorkbench）；包内默认配置快照；页面新版本提示（只比正式版）；埋点分析请求端下拉候选项按实测抓包。\n\n## 变更\n\n- chore(release): 版本号 0.2.4（发内测版 v0.2.4-beta.1）\n- feat(workbench): 数据根迁到可见目录 ~/ClientWorkbench + 默认配置快照 + 新版本提示 + 请求端候选项按实测抓包\n- docs: 规范两条安装命令（mac 终端 curl|bash / win PowerShell irm|iex，正式+内测对照表）\n- docs(agent): zip 用户自动建 cw 命令 + 安装下载兜底的执行账",
+  "published_at": "2026-12-24T02:52:33Z",
+  "notes": "更新提示改为同渠道比较：正式版只比 stable、内测版只比 beta（内测版提示命令 cw update --beta）。\n\n## 变更\n\n- feat(update-check): 更新提示按渠道各比各的（正式版只比 stable，内测版只比 beta）\n- docs(agent): 发内测版 v0.2.4-beta.1 执行账",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.1/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.1/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.2/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.4-beta.2/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/931920281",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/931920275"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/931987336",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/931987335"
   }
 }
