@@ -1,17 +1,17 @@
 {
   "channel": "stable",
-  "tag": "v0.2.5",
-  "version": "0.2.5",
-  "base_version": "0.2.5",
+  "tag": "v0.2.6",
+  "version": "0.2.6",
+  "base_version": "0.2.6",
   "prerelease": false,
-  "published_at": "2026-12-24T14:51:06Z",
-  "notes": "## 变更\n\n- chore(release): v0.2.5（整合方案D + CLI 交互 + 槽位校验 + 登录回调修复 + 顶栏样式）",
+  "published_at": "2026-12-24T15:29:35Z",
+  "notes": "## 变更\n\n- fix(auth): 登录后不再二次跳 *.localhost + auth.log 诊断 + 「粘贴回调地址」兜底；发 0.2.6",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.5/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.5/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.6/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.2.6/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935090361",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935090360"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935275835",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/935275859"
   }
 }
