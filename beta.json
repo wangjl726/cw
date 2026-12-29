@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.5",
-  "version": "0.3.0-beta.5",
+  "tag": "v0.3.0-beta.6",
+  "version": "0.3.0-beta.6",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-29T10:45:50Z",
-  "notes": "source commit: `b5c5626a072293c0c55d347f5503bb03ebe139a1`（dm_prism_qa · workbench/）\n\n## 变更\n\n- feat(1h): 打包版开箱可用（repo 自动探测 + 页面填仓库保存）· 设备下拉补沙盒模拟器(未启动也列) · 出用例禁用原因 · 禁用态灰化 · CI 8 条平台无关化（verify_rules 兜底随包模板 + conftest 早设 CW_DATA_ROOT + python3 兜底 + skipif）\n- docs(1g): 收口 —— iteration_plan P1–P5 全勾 + 1g changelog（根 + workbench）",
+  "published_at": "2026-12-29T11:14:09Z",
+  "notes": "source commit: `a15809da4a361d464216216abaa09f8715fec8fa`（dm_prism_qa · workbench/）\n\n## 变更\n\n- fix(1h+): ①收下勾选点了没反应（closest('table') 扑空→取 .hd2 的兄弟 table）②自动化页顶栏补 接入指南/问题反馈/飞书登录 ③重启服务复用同渠道标签并强制刷新（URL 带 ?ch=）④loc.gesture.grid 丢了 → knowledge-extras 自动并回 kpack（重建不再丢）\n- docs(1h): 收口 —— iteration_plan H1–H5 全勾 + 1h changelog（根 + workbench）",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.5/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.5/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.6/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.6/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964503735",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964503734"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964630085",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964630084"
   }
 }
