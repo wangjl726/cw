@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.2",
-  "version": "0.3.0-beta.2",
+  "tag": "v0.3.0-beta.3",
+  "version": "0.3.0-beta.3",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-29T09:05:25Z",
-  "notes": "source commit: `0c95b28ede2e8d20724e70483d1833aeb74c3279`（dm_prism_qa · workbench/）\n\n## 变更\n\n- feat(1g): 品牌右侧加「本地调试」小标（源码跑 channel='' → 灰标；打包版按渠道显示 Beta 蓝标/无标）—— 首页 + 自动化页都带",
+  "published_at": "2026-12-29T09:20:34Z",
+  "notes": "source commit: `efcc411baf706568443aaa0c856322d328fb4e87`（dm_prism_qa · workbench/）\n\n## 变更\n\n- test(ci): facade.test 两处 kpack 改用临时夹具（knowledge/ 被 gitignore → CI 上 ci-gates 一直红）\n- feat(1g): 顶栏 -- build 折到品牌下面（dashboard + 自动化页同构）· 本地调试版也显示 build（git HEAD 时间+短sha）· 自动化页子页签对齐端侧工作台（白底条/40px/同字号/同下划线）+ 字号控件令牌统一",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.2/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.2/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.3/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.3/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964014206",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964014262"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964088254",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964088237"
   }
 }
