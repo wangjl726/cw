@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.6",
-  "version": "0.3.0-beta.6",
+  "tag": "v0.3.0-beta.7",
+  "version": "0.3.0-beta.7",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-29T11:14:09Z",
-  "notes": "source commit: `a15809da4a361d464216216abaa09f8715fec8fa`（dm_prism_qa · workbench/）\n\n## 变更\n\n- fix(1h+): ①收下勾选点了没反应（closest('table') 扑空→取 .hd2 的兄弟 table）②自动化页顶栏补 接入指南/问题反馈/飞书登录 ③重启服务复用同渠道标签并强制刷新（URL 带 ?ch=）④loc.gesture.grid 丢了 → knowledge-extras 自动并回 kpack（重建不再丢）\n- docs(1h): 收口 —— iteration_plan H1–H5 全勾 + 1h changelog（根 + workbench）",
+  "published_at": "2026-12-29T11:26:38Z",
+  "notes": "source commit: `12b0858a1fbaa3cc7f7e7f944d411e17cc2c33cb`（dm_prism_qa · workbench/）\n\n## 变更\n\n- ui(1h2): 监听状态+开始监听 / 设备状态 挪进页签那一行（view-bar / subtabs 右侧）· human.md 测试步骤/断言改人话（启动 App/点击/等待（最多 3s）…）· 抽屉里字面 \\n 还原成换行 · 重画 4 个候选目录 human.md",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.6/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.6/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.7/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.7/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964630085",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964630084"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964692962",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964692965"
   }
 }
