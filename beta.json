@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.3",
-  "version": "0.3.0-beta.3",
+  "tag": "v0.3.0-beta.4",
+  "version": "0.3.0-beta.4",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-29T09:20:34Z",
-  "notes": "source commit: `efcc411baf706568443aaa0c856322d328fb4e87`（dm_prism_qa · workbench/）\n\n## 变更\n\n- test(ci): facade.test 两处 kpack 改用临时夹具（knowledge/ 被 gitignore → CI 上 ci-gates 一直红）\n- feat(1g): 顶栏 -- build 折到品牌下面（dashboard + 自动化页同构）· 本地调试版也显示 build（git HEAD 时间+短sha）· 自动化页子页签对齐端侧工作台（白底条/40px/同字号/同下划线）+ 字号控件令牌统一",
+  "published_at": "2026-12-29T09:41:22Z",
+  "notes": "source commit: `d81ae509d87626e6729a22a07eb9b6c46b4b3f75`（dm_prism_qa · workbench/）\n\n## 变更\n\n- fix(cw_auto 运行页): 进度条移到卡片顶部（不定长条，不再假百分比）· 日志改人话+本地时间+不截断 · 当前屏 contain 完整显示 320px · 步骤行不再把 caseId 当 target · poll 以 run.json 为准（修「刚跑完显示 pass 0 / 0 步」的竞态）\n- docs(1g P5): 新人一页纸 docs/newcomer-cw.md（装 cw beta → PRISM_REPO_ROOT → 打开自动化页 → 跑一条 → 常见问题）+ README 文档表",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.3/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.3/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.4/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.4/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964088254",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964088237"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964207581",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964207578"
   }
 }
