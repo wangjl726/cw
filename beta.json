@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.4",
-  "version": "0.3.0-beta.4",
+  "tag": "v0.3.0-beta.5",
+  "version": "0.3.0-beta.5",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-29T09:41:22Z",
-  "notes": "source commit: `d81ae509d87626e6729a22a07eb9b6c46b4b3f75`（dm_prism_qa · workbench/）\n\n## 变更\n\n- fix(cw_auto 运行页): 进度条移到卡片顶部（不定长条，不再假百分比）· 日志改人话+本地时间+不截断 · 当前屏 contain 完整显示 320px · 步骤行不再把 caseId 当 target · poll 以 run.json 为准（修「刚跑完显示 pass 0 / 0 步」的竞态）\n- docs(1g P5): 新人一页纸 docs/newcomer-cw.md（装 cw beta → PRISM_REPO_ROOT → 打开自动化页 → 跑一条 → 常见问题）+ README 文档表",
+  "published_at": "2026-12-29T10:45:50Z",
+  "notes": "source commit: `b5c5626a072293c0c55d347f5503bb03ebe139a1`（dm_prism_qa · workbench/）\n\n## 变更\n\n- feat(1h): 打包版开箱可用（repo 自动探测 + 页面填仓库保存）· 设备下拉补沙盒模拟器(未启动也列) · 出用例禁用原因 · 禁用态灰化 · CI 8 条平台无关化（verify_rules 兜底随包模板 + conftest 早设 CW_DATA_ROOT + python3 兜底 + skipif）\n- docs(1g): 收口 —— iteration_plan P1–P5 全勾 + 1g changelog（根 + workbench）",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.4/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.4/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.5/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.5/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964207581",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964207578"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964503735",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/964503734"
   }
 }
