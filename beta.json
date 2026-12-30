@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.14",
-  "version": "0.3.0-beta.14",
+  "tag": "v0.3.0-beta.15",
+  "version": "0.3.0-beta.15",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-30T09:58:35Z",
-  "notes": "source commit: `0d4c8bd1a14f82fb073c5816dcfdbf0c6aa41651`（dm_prism_qa · workbench/）\n\n1h4d 运行卡信息量：3 列（步骤｜预期｜当前屏）+ 用例标题 + 预期（断言）+ meta 行\n\n## 变更\n\n- ui(1h4d): 运行卡信息量 —— 3 列（步骤｜预期｜当前屏）· 标题带用例标题 · 预期（断言）列 · 底部 meta（设备/应用版本/驱动/起止时间）· 只有 single 才预载 plan",
+  "published_at": "2026-12-30T10:43:33Z",
+  "notes": "source commit: `7722464d0afd309e2d2947ef12017575b9f043e4`（dm_prism_qa · workbench/）\n\n## 变更\n\n- fix(onboarding): 手机侧地址通用化 —— 回环判定含 *.localhost + 局域网 IP 枚举（跳过 VPN 隧道）+ 多网卡备选",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.14/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.14/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.15/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.15/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970878472",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970878473"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/971095359",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/971095356"
   }
 }
