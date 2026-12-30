@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.10",
-  "version": "0.3.0-beta.10",
+  "tag": "v0.3.0-beta.11",
+  "version": "0.3.0-beta.11",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-30T03:36:53Z",
-  "notes": "source commit: `7b90cfd2c86116cc2f71bc2a8c8986ad0f8edf21`（dm_prism_qa · workbench/）\n\n## 变更\n\n- feat(1h3): 可复用标签的浏览器名单加全（Chrome/Edge/Brave 全家 + Chromium/Vivaldi/Opera/Quark/360极速/QQ浏览器 + Safari/STP）· 在跑探测合并成一条 osascript",
+  "published_at": "2026-12-30T04:34:32Z",
+  "notes": "source commit: `e58db00ca7ac6695f883f9f571dce2c623fab03c`（dm_prism_qa · workbench/）\n\n1h4 运行卡：步骤 checklist（中文 op + kpack name）· 紧凑结果卡 · 按钮去重 · 回放页 locator 名\n\n## 变更\n\n- feat(1h4): 运行卡「一套语言、两个场景」—— checklist（中文 op + kpack name）· 紧凑结果卡 · 按钮去重 · 回放页 locator 名",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.10/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.10/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.11/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.11/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/969185255",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/969185258"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/969435548",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/969435562"
   }
 }
