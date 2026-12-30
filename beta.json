@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.16",
-  "version": "0.3.0-beta.16",
+  "tag": "v0.3.0-beta.17",
+  "version": "0.3.0-beta.17",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-30T17:15:51Z",
-  "notes": "source commit: `75c8105ece93c6bf897e218f2f65d38d0f11c74f`（dm_prism_qa · workbench/）\n\n## 变更\n\n- feat(1j): 遗留收尾 —— 动态文案闸门 + cw 试跑（R 回路）+ 1f 复核修 + 小程序 xpath + kpack 容器自动 locator + 真机 u2 修复\n- feat(1j): 遗留收尾 —— 动态文案闸门 + cw 试跑（R 回路）+ 1f 复核修 + 小程序 xpath + kpack 容器自动 locator + 真机 u2 修复\n- docs(1i): I4 收口 —— iteration_plan 勾完（I1–I4）\n- feat(1i): 飞书业务知识库接入 casegen + v4 方法论原文进 prompt + 共用导航 fixture 化（fx.enter.membercode）+ 清老候选\n- docs(1i): 草案 v4 —— 加 I2b：出用例方法论严格照 skill v4 原文（7 步+每步产出表+测试方法论+11 字段规范+禁止事项）；source.kb 按飞书对齐已定\n- docs(1i): 草案 v3 —— 自评修正（pytest-runner 编译期 · kpack 契约已有 ui_flow · flow 无 value 只能内联 steps · 选篇 env 过滤+阈值 · prompt 实测 40k 字）\n- docs(1i): 草案补 §6 分层落点（8 端口不动 · kernel 读/选 · provider 只吃参数 · fixture 在 kernel/run 编排）\n- docs(1i): 草案补 §0.1 —— 数据源只有一套（飞书 wiki），bizkb/ 只是本地缓存\n- docs(1i): goal 草案 v1 —— 飞书业务知识库接入 casegen + 共用导航 fixture 化 + 老候选清理（Q1–Q4 按用户拍板）\n- docs(pending): 整合待决策/待处理/不做 台账（.agent/pending.md）\n- docs(task-log): 飞书 C端业务知识库迁移调研（122 篇 · 1.38M 字 · 57s 全量同步探针）",
+  "published_at": "2026-12-30T19:23:19Z",
+  "notes": "source commit: `bccfb1fd93ee7dd712257d990a47215738f861ee`（dm_prism_qa · workbench/）\n\n## 变更\n\n- docs(1k): K5 收口 —— iteration_plan 勾完\n- feat(1k): 小程序缺口做完整 —— 左右滑(scroll-view) + wx.request 采集→HAR→apis + states transitions + glossary 多源\n- docs(1j): J6 收口 —— changelog/INDEX/pending/iteration_plan 记 beta.16 已发",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.16/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.16/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.17/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.17/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/973062384",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/973062359"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/973667683",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/973667686"
   }
 }
