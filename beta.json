@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.12",
-  "version": "0.3.0-beta.12",
+  "tag": "v0.3.0-beta.13",
+  "version": "0.3.0-beta.13",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-30T09:29:07Z",
-  "notes": "source commit: `e33eec6d101a76086a57dd767b0894adbbab10a6`（dm_prism_qa · workbench/）\n\n1h4b 运行卡：结果条挪到标题下（与进度条同位互斥）· 标题去重\n\n## 变更\n\n- ui(1h4b): 跑完的结果条挪到标题下（跟进度条同位、互斥）· 标题去重只留「运行完成 + 用例 tag」\n- docs(1h4): changelog 补 beta.11 真跑验证（打包版 pass=1）",
+  "published_at": "2026-12-30T09:46:13Z",
+  "notes": "source commit: `2fa3f4a3bb19b2e0e45c9b8ba96f944769452537`（dm_prism_qa · workbench/）\n\n1h4c 运行卡：删事件日志（跟步骤重复）→ 只在失败时出「失败详情」\n\n## 变更\n\n- fix(1h4c): 删「事件日志」（跟步骤 checklist 同一份）→ 换只在失败时出现的「失败详情」（results.detail + triage 建议）· 删 logTail/_event_line · 占位文案改人话",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.12/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.12/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.13/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.13/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970725358",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970725355"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970822169",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970822166"
   }
 }
