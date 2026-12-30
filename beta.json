@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.11",
-  "version": "0.3.0-beta.11",
+  "tag": "v0.3.0-beta.12",
+  "version": "0.3.0-beta.12",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-30T04:34:32Z",
-  "notes": "source commit: `e58db00ca7ac6695f883f9f571dce2c623fab03c`（dm_prism_qa · workbench/）\n\n1h4 运行卡：步骤 checklist（中文 op + kpack name）· 紧凑结果卡 · 按钮去重 · 回放页 locator 名\n\n## 变更\n\n- feat(1h4): 运行卡「一套语言、两个场景」—— checklist（中文 op + kpack name）· 紧凑结果卡 · 按钮去重 · 回放页 locator 名",
+  "published_at": "2026-12-30T09:29:07Z",
+  "notes": "source commit: `e33eec6d101a76086a57dd767b0894adbbab10a6`（dm_prism_qa · workbench/）\n\n1h4b 运行卡：结果条挪到标题下（与进度条同位互斥）· 标题去重\n\n## 变更\n\n- ui(1h4b): 跑完的结果条挪到标题下（跟进度条同位、互斥）· 标题去重只留「运行完成 + 用例 tag」\n- docs(1h4): changelog 补 beta.11 真跑验证（打包版 pass=1）",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.11/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.11/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.12/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.12/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/969435548",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/969435562"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970725358",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970725355"
   }
 }
