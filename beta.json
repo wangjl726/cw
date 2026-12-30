@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.13",
-  "version": "0.3.0-beta.13",
+  "tag": "v0.3.0-beta.14",
+  "version": "0.3.0-beta.14",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-30T09:46:13Z",
-  "notes": "source commit: `2fa3f4a3bb19b2e0e45c9b8ba96f944769452537`（dm_prism_qa · workbench/）\n\n1h4c 运行卡：删事件日志（跟步骤重复）→ 只在失败时出「失败详情」\n\n## 变更\n\n- fix(1h4c): 删「事件日志」（跟步骤 checklist 同一份）→ 换只在失败时出现的「失败详情」（results.detail + triage 建议）· 删 logTail/_event_line · 占位文案改人话",
+  "published_at": "2026-12-30T09:58:35Z",
+  "notes": "source commit: `0d4c8bd1a14f82fb073c5816dcfdbf0c6aa41651`（dm_prism_qa · workbench/）\n\n1h4d 运行卡信息量：3 列（步骤｜预期｜当前屏）+ 用例标题 + 预期（断言）+ meta 行\n\n## 变更\n\n- ui(1h4d): 运行卡信息量 —— 3 列（步骤｜预期｜当前屏）· 标题带用例标题 · 预期（断言）列 · 底部 meta（设备/应用版本/驱动/起止时间）· 只有 single 才预载 plan",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.13/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.13/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.14/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.14/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970822169",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970822166"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970878472",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/970878473"
   }
 }
