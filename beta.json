@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.17",
-  "version": "0.3.0-beta.17",
+  "tag": "v0.3.0-beta.18",
+  "version": "0.3.0-beta.18",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-30T19:23:19Z",
-  "notes": "source commit: `bccfb1fd93ee7dd712257d990a47215738f861ee`（dm_prism_qa · workbench/）\n\n## 变更\n\n- docs(1k): K5 收口 —— iteration_plan 勾完\n- feat(1k): 小程序缺口做完整 —— 左右滑(scroll-view) + wx.request 采集→HAR→apis + states transitions + glossary 多源\n- docs(1j): J6 收口 —— changelog/INDEX/pending/iteration_plan 记 beta.16 已发",
+  "published_at": "2026-12-31T10:11:15Z",
+  "notes": "source commit: `a1260e21e409cdae722a1338547079d5d4f16c6a`（dm_prism_qa · workbench/）\n\n## 变更\n\n- fix(ui): 数据分析页去掉监听簇 · 自动化页 strip 进页签行+页签同宽 · 设备胶囊离线改 ○/灰 · 运行卡预览放大(440)\n- docs: 记 v0.3.0-beta.17 已发（1k 一包）",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.17/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.17/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.18/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.18/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/973667683",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/973667686"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/977321236",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/977321234"
   }
 }
