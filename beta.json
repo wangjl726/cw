@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.18",
-  "version": "0.3.0-beta.18",
+  "tag": "v0.3.0-beta.19",
+  "version": "0.3.0-beta.19",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2026-12-31T10:11:15Z",
-  "notes": "source commit: `a1260e21e409cdae722a1338547079d5d4f16c6a`（dm_prism_qa · workbench/）\n\n## 变更\n\n- fix(ui): 数据分析页去掉监听簇 · 自动化页 strip 进页签行+页签同宽 · 设备胶囊离线改 ○/灰 · 运行卡预览放大(440)\n- docs: 记 v0.3.0-beta.17 已发（1k 一包）",
+  "published_at": "2027-01-01T10:15:12Z",
+  "notes": "source commit: `8bc618f4908d7ff14ad2bd5decc3ca867db7ea1c`（dm_prism_qa · workbench/）\n\n1l 一体化整合：候选状态解释 + 一个主按钮、试跑进运行卡、共享顶栏 + 设备上提、抓包数据根合并；P10：改名收下、帮助/反馈页内弹（共享 chrome）、auth JS 一份\n\n## 变更\n\n- feat(1l-P10): 补完留后三件 —— 改名收下(asId) · 共享 chrome(页内弹帮助/反馈 + auth JS 一份) · 两页同一份 env\n- docs(1l): 记 L4 真跑（auto- 会话落进工作台数据根）+ 勾完 iteration_plan\n- feat(1l): 自动化页一体化整合 —— 状态解释+主按钮 · 试跑接运行卡 · 共享顶栏+设备上下文 · 抓包数据根合并\n- docs: 记 v0.3.0-beta.18 已发（UI 走查 4 条）",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.18/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.18/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.19/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.19/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/977321236",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/977321234"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/983138333",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/983138313"
   }
 }
