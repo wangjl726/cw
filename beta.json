@@ -1,17 +1,17 @@
 {
   "channel": "beta",
-  "tag": "v0.3.0-beta.19",
-  "version": "0.3.0-beta.19",
+  "tag": "v0.3.0-beta.20",
+  "version": "0.3.0-beta.20",
   "base_version": "0.3.0",
   "prerelease": true,
-  "published_at": "2027-01-01T10:15:12Z",
-  "notes": "source commit: `8bc618f4908d7ff14ad2bd5decc3ca867db7ea1c`（dm_prism_qa · workbench/）\n\n1l 一体化整合：候选状态解释 + 一个主按钮、试跑进运行卡、共享顶栏 + 设备上提、抓包数据根合并；P10：改名收下、帮助/反馈页内弹（共享 chrome）、auth JS 一份\n\n## 变更\n\n- feat(1l-P10): 补完留后三件 —— 改名收下(asId) · 共享 chrome(页内弹帮助/反馈 + auth JS 一份) · 两页同一份 env\n- docs(1l): 记 L4 真跑（auto- 会话落进工作台数据根）+ 勾完 iteration_plan\n- feat(1l): 自动化页一体化整合 —— 状态解释+主按钮 · 试跑接运行卡 · 共享顶栏+设备上下文 · 抓包数据根合并\n- docs: 记 v0.3.0-beta.18 已发（UI 走查 4 条）",
+  "published_at": "2027-01-01T12:10:08Z",
+  "notes": "source commit: `c979eb3106304a413be0a36c91f80273d591dc7e`（dm_prism_qa · workbench/）\n\n1m 文档与门禁：手册对齐 research-first 2.0（INDEX 重写 · 10 页模板+pin · reusable 拆三表 · 两棵树 · CI handbook-audit）；自 beta.19 起无 cw 运行代码改动\n\n## 变更\n\n- docs(1m): 手册对齐 research-first 2.0 —— INDEX 过期重写 · 10 页模板+pin · reusable 拆三表 · 两棵树 · CI handbook-audit（含并行会话的 128 条 changelog 2.0 全量补录）\n- docs(rules): 项目规则对齐 research-first 2.0 —— AGENTS 加 2.0 节（字段/命令/豁免）· G11 描述 · dev-playbook 7 步\n- chore(gate): G11 认 research-first 2.0 的 `- 变化` 字段（老 `- 变化与原因` 照旧）+ gates 手册模块（首条 2.0 字段条目）\n- docs: 记 v0.3.0-beta.19 已发（1l 一体化整合 + P10）",
   "assets": {
-    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.19/cw-mac.zip",
-    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.19/cw-win.zip"
+    "cw-mac.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.20/cw-mac.zip",
+    "cw-win.zip": "https://github.com/wangjl726/cw/releases/download/v0.3.0-beta.20/cw-win.zip"
   },
   "asset_api_urls": {
-    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/983138333",
-    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/983138313"
+    "cw-mac.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/983598710",
+    "cw-win.zip": "https://api.github.com/repos/wangjl726/cw/releases/assets/983598749"
   }
 }
